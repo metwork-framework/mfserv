@@ -5,6 +5,7 @@
 ### New Features
 
 - bump express nodejs module to 4.22.3 (fix high CVE-2026-4867) (#724) (#725)
+- bump Django minimal version to 5.2.20 in django plugin (#729) (#730)
 
 ## v2.3.11 (2026-10-21)
 
